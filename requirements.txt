@@ -1,0 +1,5 @@
+# Dependencies for the personal productivity automation system
+psutil
+requests
+python-dotenv
+notion-client
