@@ -1,5 +1,6 @@
 # main.py
 # Script principal que ejecuta todo el flujo diario
+from modules.capturar_actividad import capturar_actividad
 
 def main():
     """

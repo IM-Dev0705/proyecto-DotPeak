@@ -1,20 +1,15 @@
 # capturar_actividad.py
 # Módulo para capturar actividades usando psutil o activitywatch
 
-def iniciar_monitor():
-    """
-    Configura activitywatch o psutil para capturar la actividad del usuario
-    """
-    pass
+import psutil
+import time
+from notion_api import leerBaseDeDatosNotion
 
-def obtener_actividad():
+def capturar_actividad( horaInicio, horaFin):
     """
-    Obtiene la actividad capturada en un intervalo de tiempo
+    Captura la actividad del usuario durante un período de tiempo especificado.
     """
-    pass    
 
-def detener_monitor():
-    """
-    Detiene la captura de actividad y guarda los datos en actividad.json
-    """
-    pass
+    Actividad = {}
+
+    
