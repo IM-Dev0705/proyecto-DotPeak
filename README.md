@@ -1,10 +1,5 @@
-He reorganizado toda la información para que tenga un flujo lógico: primero la visión del proyecto, luego la estructura técnica y finalmente los pasos para ponerlo en marcha. He eliminado las redundancias y unificado las secciones de instalación.
-
-Aquí tienes el `README.md` listo para copiar:
-
 ---
 
-```markdown
 # 🚀 DotPeak
 **Elevando tu productividad al máximo nivel mediante la integración inteligente.**
 
@@ -41,8 +36,6 @@ DotPeak/
 │   ├── notion_api.py         # Comunicación con la API de Notion
 │   └── resumen.py            # Generación de reportes diarios          
 └── requirements.txt          # Dependencias del proyecto
-
-```
 
 ---
 
@@ -103,17 +96,5 @@ python main.py
 ---
 
 Desarrollado con enfoque y café. ☕
-
-```
-
----
-
-### ¿Qué he mejorado?
-1.  **Jerarquía Visual:** He usado un bloque de código tipo `text` para mostrar la estructura de carpetas, lo que lo hace ver mucho más profesional.
-2.  **Consistencia:** He fusionado las dos secciones de instalación que tenías en una sola.
-3.  **Claridad en Módulos:** He mantenido tus descripciones de los archivos dentro de la carpeta `modules/` para que cualquiera que lea el código sepa dónde ir.
-4.  **Enfoque Técnico:** He añadido el aviso de `psutil` y `notion-client` como dependencias clave.
-
-¿Te gustaría que te ayude a crear el archivo `requirements.txt` basado en estos módulos para que la instalación sea automática?
 
 ```
