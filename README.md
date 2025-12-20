@@ -25,7 +25,6 @@ El sistema permite gestionar flujos de trabajo de alto rendimiento mediante:
 
 ## 📂 Estructura del Proyecto
 
-```text
 DotPeak/
 ├── main.py                   # Script principal de ejecución
 ├── config/                   # Configuración y parámetros (settings.json)
@@ -53,7 +52,7 @@ DotPeak/
 git clone [https://github.com/tu-usuario/DotPeak.git](https://github.com/tu-usuario/DotPeak.git)
 cd DotPeak
 
-```
+
 
 
 2. Instalar las dependencias necesarias:
