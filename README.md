@@ -1,11 +1,11 @@
----
+
 
 # 🚀 DotPeak
 **Elevando tu productividad al máximo nivel mediante la integración inteligente.**
 
 DotPeak es una herramienta diseñada para monitorizar el enfoque en aplicaciones específicas, actuando como un puente entre tus objetivos definidos en la nube (**Notion**) y tu actividad local.
 
----
+
 
 ## 📋 Descripción del Proyecto
 El sistema permite gestionar flujos de trabajo de alto rendimiento mediante:
