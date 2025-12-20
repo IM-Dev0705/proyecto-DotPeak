@@ -23,8 +23,8 @@ El sistema permite gestionar flujos de trabajo de alto rendimiento mediante:
 
 ---
 
-## 📂 Estructura del Proyecto
-
+## 📂 Estructura del Proyecto`
+```
 DotPeak/
 ├── main.py                   # Script principal de ejecución
 ├── config/                   # Configuración y parámetros (settings.json)
@@ -35,7 +35,7 @@ DotPeak/
 │   ├── notion_api.py         # Comunicación con la API de Notion
 │   └── resumen.py            # Generación de reportes diarios          
 └── requirements.txt          # Dependencias del proyecto
-
+```
 ---
 
 ## 🛠️ Requisitos e Instalación
@@ -51,7 +51,7 @@ DotPeak/
 ```bash
 git clone [https://github.com/tu-usuario/DotPeak.git](https://github.com/tu-usuario/DotPeak.git)
 cd DotPeak
-
+```
 
 
 
